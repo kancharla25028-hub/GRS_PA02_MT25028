@@ -1,0 +1,19 @@
+# started on Fri Feb  6 08:50:40 2026
+
+
+ Performance counter stats for 'timeout 10 ./throughput_client 127.0.0.1 9500 4096 5':
+
+           391,745      context-switches                                                      
+    10,027,671,351      cpu_atom/cycles/                                                        (5.98%)
+    12,008,813,040      cpu_core/cycles/                                                        (94.02%)
+   <not supported>      cpu_atom/L1-dcache-load-misses/                                       
+       654,927,706      cpu_core/L1-dcache-load-misses/                                         (94.02%)
+                 0      cpu_atom/LLC-load-misses/                                               (5.98%)
+            21,850      cpu_core/LLC-load-misses/                                               (94.02%)
+
+       5.001630037 seconds time elapsed
+
+       0.052316000 seconds user
+       2.668803000 seconds sys
+
+
